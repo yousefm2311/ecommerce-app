@@ -1,16 +1,52 @@
-# ecommerce_app
+# Ecommerce App
 
-A new Flutter project.
+A Flutter e-commerce application concept with product browsing, shopping flows, and mobile-first customer screens.
+
+## Status
+
+Public portfolio candidate.
+
+## Features
+
+- Product browsing workflow
+- Mobile-first shopping interface
+- Cart and checkout-ready structure
+- Reusable Flutter UI components
+
+## Tech Stack
+
+- Flutter
+- Dart
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+```bash
+git clone https://github.com/yousefm2311/ecommerce-app.git
+cd ecommerce-app
+flutter pub get
+flutter run
+```
 
-A few resources to get you started if this is your first Flutter project:
+## Environment Variables
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Create local configuration only when external services are used.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```env
+API_BASE_URL=
+```
+
+Never commit real secrets or production credentials.
+
+## Screenshots
+
+Add product, cart, and checkout screenshots before pinning this repository.
+
+```md
+![Products screen](docs/screenshots/products.png)
+```
+
+## Author
+
+Yousef Mohamed
+
+- GitHub: https://github.com/yousefm2311
